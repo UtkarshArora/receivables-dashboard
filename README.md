@@ -53,7 +53,3 @@ Unit/component coverage includes:
 npm install
 npm run dev
 ```
-
-## Resume signal
-
-Audited to WCAG 2.1 AA with axe; component-tested dashboard widgets and receivables logic with Jest and React Testing Library.
